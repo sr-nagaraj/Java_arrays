@@ -1,0 +1,65 @@
+🧩 Beginner-Level Questions
+
+Find the maximum and minimum element in an array.
+
+Find the sum and average of all elements in an array.
+
+Search for an element in an array (linear search).
+
+Count even and odd numbers in an array.
+
+Reverse the elements of an array.
+
+Copy one array into another.
+
+Print elements at even and odd indices.
+
+Find the second largest and second smallest elements.
+
+Check if an array is sorted (ascending or descending).
+
+Count the frequency of each element in an array.
+
+⚙️ Intermediate-Level Questions
+
+Remove duplicates from an array.
+
+Sort an array (without using built-in functions).
+
+Merge two arrays into a single sorted array.
+
+Rotate an array left/right by k positions.
+
+Find missing numbers in a sequence (e.g., 1 to n).
+
+Find all pairs of elements whose sum equals a given number.
+
+Find the intersection and union of two arrays.
+
+Move all zeros to the end of the array.
+
+Find the majority element (element appearing more than n/2 times).
+
+Check if two arrays are equal or not.
+
+💡 Challenge-Level Questions
+
+Find the subarray with the maximum sum (Kadane’s Algorithm).
+
+Find the longest consecutive sequence in an array.
+
+Rearrange positive and negative numbers alternately.
+
+Find the duplicate number(s) in an array of n+1 integers.
+
+Find the common elements in three sorted arrays.
+
+Find the equilibrium index (where left sum = right sum).
+
+Count inversions in an array.
+
+Rearrange array in wave form (a1 ≥ a2 ≤ a3 ≥ a4...).
+
+Find maximum product subarray.
+
+Implement prefix sum and suffix sum arrays.
